@@ -217,8 +217,8 @@ LASSI translates only the main source file. The compiler is given the applicatio
 LASSI is the first in a family of tools from the SPEAR research group for LLM-based automated refactoring of parallel scientific GPU code:
 
 - **LASSI** (this repository): translating code between parallel programming models, with a compile-and-run self-correction loop.
-- [**LASSI-EE**](https://github.com/SPEAR-UIC/LASSI-EE): uses the same loop to refactor code for energy efficiency, using GPU power measurements and an LLM judge.
-- [**LASSI-Verify**](https://github.com/SPEAR-UIC/LASSI-Verify): replaces the LLM judge with empirical verification tiers, to check that a refactored kernel is equivalent to the original.
+- [**LASSI-EE**](https://github.com/SPEAR-UIC/LASSI-EE): uses the same loop to refactor code for energy efficiency, using GPU power measurements and an LLM judge. Published at EESP '26 (SC26 Workshops); see [Citation](#citation).
+- [**LASSI-Verify**](https://github.com/SPEAR-UIC/LASSI-Verify): replaces the LLM judge with empirical verification tiers, to check that a refactored kernel is equivalent to the original. Published at Correctness '26 (SC26 Workshops); see [Citation](#citation).
 
 ## Citation
 
@@ -227,6 +227,12 @@ If you use LASSI in your work, please cite:
 > M. T. Dearing, Y. Tao, X. Wu, Z. Lan, and V. Taylor, "LASSI: An LLM-based Automated Self-Correcting Pipeline for Translating Parallel Scientific Codes," in *International Workshop on Large Language Models and HPC (LLMxHPC), IEEE International Conference on Cluster Computing (CLUSTER) Workshops*, 2024. DOI: [10.1109/CLUSTERWorkshops61563.2024.00029](https://doi.org/10.1109/CLUSTERWorkshops61563.2024.00029). Pre-print: [arXiv:2407.01638](https://arxiv.org/abs/2407.01638).
 
 See [`CITATION.cff`](CITATION.cff) for a machine-readable version.
+
+If you use the related tools, please also cite the corresponding paper:
+
+> M. T. Dearing, Y. Tao, X. Wu, Z. Lan, and V. Taylor, "LASSI-EE: LLM-based automated refactoring of parallel scientific codes for energy efficiency," in *Proceedings of the 3rd International Workshop on Energy Efficiency with Sustainable Performance (EESP '26)*, held with SC26: The International Conference for High Performance Computing, Networking, Storage and Analysis, Nov. 2026. DOI: [10.1109/SCW72768.2026.00196](https://doi.ieeecomputersociety.org/10.1109/SCW72768.2026.00196).
+
+> M. T. Dearing, X. Wu, Z. Lan, and V. Taylor, "LASSI-Verify: Adaptive empirical verification of LLM-generated parallel scientific code transformations," in *Proceedings of the 10th International Workshop on Software Correctness for HPC Applications (Correctness '26)*, held with SC26: The International Conference for High Performance Computing, Networking, Storage and Analysis, Nov. 2026. DOI: [10.1109/SCW72768.2026.00051](https://doi.ieeecomputersociety.org/10.1109/SCW72768.2026.00051).
 
 **Contact:** Matthew T. Dearing, University of Illinois Chicago, mdear2 (at) uic.edu
 
